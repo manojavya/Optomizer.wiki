@@ -1,6 +1,6 @@
 Welcome to the Optomizer wiki!
 
-This is a Tutorial on how to run the app:
+### This is a Tutorial on how to run the app:
 
 1.Go to the area you saved your file (I saved mine in downloads so i go to downloads)
 
@@ -14,7 +14,7 @@ This is a Tutorial on how to run the app:
 
 ![image](https://github.com/user-attachments/assets/fc57b47b-a084-4cf5-9667-b8e3e45f7981)
 
-4.The folders depend on the download location
+## 4.The folders depend on the download location
 
 
 
