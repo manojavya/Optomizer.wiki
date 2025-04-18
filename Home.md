@@ -14,6 +14,11 @@ Welcome to the Optomizer wiki!
 
 ![image](https://github.com/user-attachments/assets/fc57b47b-a084-4cf5-9667-b8e3e45f7981)
 
+Then you should see this:
+
+![image](https://github.com/user-attachments/assets/92c32280-3f05-40aa-b04c-ce847fc89cb5)
+
+
 ## 4.The folders depend on the download location
 
 
