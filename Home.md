@@ -2,22 +2,15 @@ Welcome to the Optomizer wiki!
 
 ### This is a Tutorial on how to run the app:
 
-1.Go to the area you saved your file (I saved mine in downloads so i go to downloads)
+1.Go to the area you saved your file:
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/349d000b-47a1-4333-aec8-fc46f751f80a" />
 
-![image](https://github.com/user-attachments/assets/b9c7a928-b53c-444e-9425-12aa621e343e)
+3. Run `java -jar <filename>` (on my pc it is OptomizerV3.2.0 so put your downloads filename)and you should see this
 
-2.Get the file name
-
-![image](https://github.com/user-attachments/assets/d8ccccce-3556-4f98-b56d-29365fda340f)
-
-3. Run sudo java -jar <filename> (on my pc it is OptomizerV1.0.0 so put your downloads filename) and enter password when prompted and you should see this
-
-![image](https://github.com/user-attachments/assets/fc57b47b-a084-4cf5-9667-b8e3e45f7981)
 
 Then you should see this:
 
-![image](https://github.com/user-attachments/assets/92c32280-3f05-40aa-b04c-ce847fc89cb5)
-
+<img width="506" height="276" alt="image" src="https://github.com/user-attachments/assets/2cce2172-fe37-4d93-9a8d-3bdb991d151d" />
 
 ## 4.The folders depend on the download location
 
