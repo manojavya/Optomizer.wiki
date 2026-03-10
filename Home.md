@@ -13,6 +13,7 @@ Then you should see this:
 <img width="506" height="276" alt="image" src="https://github.com/user-attachments/assets/2cce2172-fe37-4d93-9a8d-3bdb991d151d" />
 
 ## 4.The folders depend on the download location
+**My mouse pointer is not that ugly, it is because that app use GTK themes it makes the mouse only Green and enlarged, my actual mouse is the chroma cursors.**
 
 
 
